@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hanaa's Balloons Shop — Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <div class="brand"><a href="index.html">Hanaa's Balloons Shop</a></div>
+      <nav>
+        <a href="shop.html">Shop</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <h2>Create your balloon arch</h2>
+      <p>Pick up to 5 colors, a shape, and an arch style — preview below.</p>
+
+      <div class="customizer-grid">
+        <div class="controls card">
+          <label>Balloon shape</label>
+          <select id="shape-select">
+            <option value="round">Round</option>
+            <option value="heart">Heart</option>
+            <option value="star">Star</option>
+          </select>
+
+          <label>Arch style</label>
+          <select id="arch-select">
+            <option value="classic">Classic arch</option>
+            <option value="spiral">Spiral</option>
+            <option value="organic">Organic</option>
+            <option value="garland">Garland</option>
+          </select>
+
+          <label>Pick color</label>
+          <input type="color" id="color-picker" value="#ff69b4" />
+
+          <div class="row">
+            <button id="add-color" class="btn">Add color</button>
+            <button id="reset-colors" class="btn btn-outline">Reset</button>
+          </div>
+
+          <div id="color-chips" class="chip-row" aria-live="polite"></div>
+
+          <div class="row" style="margin-top:12px;">
+            <button id="download-design" class="btn">Download design</button>
+            <a class="btn btn-outline" href="contact.html">Order now</a>
+          </div>
+        </div>
+
+        <div class="preview card">
+          <h3>Your preview</h3>
+          <canvas id="shop-canvas" width="900" height="420" aria-label="Design preview"></canvas>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>© <span id="year-shop"></span> Hanaa's Balloons Shop</div>
+      <div>WhatsApp: <strong>+20-XXX-XXX-XXXX</strong></div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+  <script src="customizer.js"></script>
+</body>
+</html>
